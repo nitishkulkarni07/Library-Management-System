@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+{% extends "index.html" %}
+{% load static %}
+
+{% block main_content %}
+
+<main role="main">
+
+<div class="jumbotron">
+    <div class="container">
+        <img src="{% static '/logo.png'%}" class="rounded float-start" alt="LIBM" height="200" style="margin-right: 20px;">
+        <h1 class="display-4"><b>Hello, Bookies!</b> </h1>
+        <p>Welcome to the Library. We have a large collection of 
+astounding books, where people love to read and explore their thoughts.</p>
+        <p><a role="button" href="/book" class="btn btn-primary btn-lg">Explore our collection >></a></p>
+    </div>
+
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col">
+      <h2>Why Reading is important?</h2>
+      <p>Reading strengthens the neurological pathways of your brain, increases memory abilities and functions as one of the best forms of mental exercise available. It is also one of the most effective methods for reducing stress, studies show that reading for only 6 minutes can reduce your heart rate and alleviate tension.</p>
+    </div>
+    <div class="col">
+      <h2>Key Benefits</h2>
+      <ul>
+      <li>Brain Exercise</li>
+      <li>Stress Relief</li>
+      <li>Empathy Growth</li>
+      <li>Better Communication</li>
+      <li>Knowledge Gains</li>
+      </ul>
+      </div>
+    <div  class="col">
+      <h2>Thought for the Day!</h2>
+      <p>"A book is a dream that you hold in your hand." </p>
+      <p align="right"> — Neil Gaiman</p>
+    </div>
+    <hr>
+  </div>
+  </main>
+  <footer class="container"><p>© THE LIBRARY</p></footer>
+  
+
+{% endblock %}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+            .my_label{
+                color:red; font-size: 20px;
+            }
+            .my_sec_label{
+                color:blue; font-size: 20px;
+            }
+        </style>
+        <meta charset="UTF-8">
+        <title>Library Information Management</title>
+    </head>
+    <body>
+        <h1><fontsize="40"></fontsize>Welcome to our Library</h1>
+        <form method="POST" action="/save">
+            {% csrf_token %}
+        <table>
+            <tbody>
+                <tr>
+                    <td><label class="my_label"><font color="red">Student Name</font></label></td>
+                    <td><input type="text" name="student_name"></td>
+                </tr>
+                <tr>
+                    <td><label class="my_sec_label">Student Age</font></label></td>
+                    <td><input type="text" name="student_age"></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><button type="submit" style="display: block;margin-top: 15px;margin-bottom: 15px; width: 100%;">Save</button></td>
+                </tr>
+            </tbody>
+        </table>
+            
+             
+            
+            
+            
+        </form>
+        <a href="/shop">Shopping</a>
+    </body>
+</html>
